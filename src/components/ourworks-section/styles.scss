@@ -1,0 +1,24 @@
+.ourworks-section{
+   
+ .container{
+      .image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 50px;
+ }
+
+.image-grid img {
+  width: 100%;
+  height:250px;
+  border-radius: 0px;
+  image-resolution: 100%;
+ }
+
+
+    }
+   
+}
+    
+    
+

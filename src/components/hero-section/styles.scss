@@ -1,0 +1,39 @@
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    height: 80vh;
+    padding: 100px 0;
+    background: linear-gradient(rgba(0,0,0,0.6)),url("../../assets/images/daylight-environment-forest-459225.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 3px;
+    center{
+        .hero-body{
+            max-width: 60%;
+        }
+        h1{
+           font-size: 45px; 
+           color: white;
+           font-family: "Libertinus Sans", sans-serif;
+
+        }
+        p{
+            color:grey;
+        }
+        button{
+            border:1px solid #fff;
+            background: transparent;
+            padding:10px 25px;
+            color: white;
+            border-radius: 25px;
+            &:hover{
+                background-color: black;
+            }
+
+        }
+    }
+    
+
+}

@@ -1,0 +1,44 @@
+.bar{
+            background-color: aliceblue;
+            height: 10px;
+            width:100%;
+            .active{
+                width: 58%;
+                height:100%;
+                background-color: green;
+
+            }
+
+        }
+        //----------------custom heading
+        .custom-heading{
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+            align-self: center;
+           
+            margin: 0 auto;
+            display:flex;
+            flex-direction: column;
+            
+            h1{
+                 font-family: "Libertinus Sans", sans-serif;
+                 font-weight: 600;
+            }
+
+            .heading-border-top{
+                height:2px;
+                width:100px;
+                background-color: black;
+                margin: 2px;
+
+            }
+            .heading-border{
+                 height:2px;
+                width:150px;
+                background-color: black;
+                margin: 3px;
+
+
+            }
+        }

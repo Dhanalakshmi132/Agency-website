@@ -1,0 +1,17 @@
+.funFacts-section {
+  padding: 50px, 20px;
+  background-color: rgb(244, 246, 246);
+}
+.funFacts-container {
+  display: flex;
+  gap: 20px;
+  padding: 50px 20px;
+  
+}
+.icon {
+  padding: 20px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  box-shadow: "0,2px,8px rgba(0,0,0,0.1)";
+  width: 250px;
+}
